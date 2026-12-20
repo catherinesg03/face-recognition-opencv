@@ -35,8 +35,6 @@ Note: if `dlib` fails to install on Windows, use a pre-built wheel. If `face_rec
 ## Output
 Recognizes known individuals in real time and displays their names with bounding boxes around their faces. Unrecognized individuals are labelled as "Unknown".
 
-![Demo](1_demo.png)
-
 ## Conclusion
 Explored facial feature extraction and distance-based comparison to build a real-time face recognition application using Python and OpenCV.
 
